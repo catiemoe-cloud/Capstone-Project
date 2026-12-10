@@ -1,0 +1,16 @@
+{
+  "company": "Apple Inc.",
+  "ticker": "AAPL",
+  "cik": "0000320193",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+  "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "downloaded_on": "2026-12-09",
+  "selection_rule": "10-K annual facts only; latest filing wins for the same fiscal-year-end; USD millions.",
+  "rows": [
+    {"fiscal_year_end":"2022-09-24","net_income":99803,"net_income_tag":"NetIncomeLoss","operating_cash_flow":122151,"operating_cash_flow_tag":"NetCashProvidedByUsedInOperatingActivities","capital_spending":10708,"capital_spending_tag":"PaymentsToAcquirePropertyPlantAndEquipment","assets_current":135405,"assets_current_tag":"AssetsCurrent","liabilities_current":153982,"liabilities_current_tag":"LiabilitiesCurrent","liabilities":302083,"liabilities_tag":"Liabilities","equity":50672,"equity_tag":"StockholdersEquity"},
+    {"fiscal_year_end":"2023-09-30","net_income":96995,"net_income_tag":"NetIncomeLoss","operating_cash_flow":110543,"operating_cash_flow_tag":"NetCashProvidedByUsedInOperatingActivities","capital_spending":10959,"capital_spending_tag":"PaymentsToAcquirePropertyPlantAndEquipment","assets_current":143566,"assets_current_tag":"AssetsCurrent","liabilities_current":145308,"liabilities_current_tag":"LiabilitiesCurrent","liabilities":290437,"liabilities_tag":"Liabilities","equity":62146,"equity_tag":"StockholdersEquity"},
+    {"fiscal_year_end":"2024-09-28","net_income":93736,"net_income_tag":"NetIncomeLoss","operating_cash_flow":118254,"operating_cash_flow_tag":"NetCashProvidedByUsedInOperatingActivities","capital_spending":9447,"capital_spending_tag":"PaymentsToAcquirePropertyPlantAndEquipment","assets_current":152987,"assets_current_tag":"AssetsCurrent","liabilities_current":176392,"liabilities_current_tag":"LiabilitiesCurrent","liabilities":308030,"liabilities_tag":"Liabilities","equity":56950,"equity_tag":"StockholdersEquity"},
+    {"fiscal_year_end":"2025-09-27","net_income":112010,"net_income_tag":"NetIncomeLoss","operating_cash_flow":111482,"operating_cash_flow_tag":"NetCashProvidedByUsedInOperatingActivities","capital_spending":12715,"capital_spending_tag":"PaymentsToAcquirePropertyPlantAndEquipment","assets_current":147957,"assets_current_tag":"AssetsCurrent","liabilities_current":165631,"liabilities_current_tag":"LiabilitiesCurrent","liabilities":285508,"liabilities_tag":"Liabilities","equity":73733,"equity_tag":"StockholdersEquity"},
+    {"fiscal_year_end":"2026-09-26","net_income":132175,"net_income_tag":"NetIncomeLoss","operating_cash_flow":145097,"operating_cash_flow_tag":"NetCashProvidedByUsedInOperatingActivities","capital_spending":9041,"capital_spending_tag":"PaymentsToAcquirePropertyPlantAndEquipment","assets_current":173857,"assets_current_tag":"AssetsCurrent","liabilities_current":169915,"liabilities_current_tag":"LiabilitiesCurrent","liabilities":292455,"liabilities_tag":"Liabilities","equity":112093,"equity_tag":"StockholdersEquity"}
+  ]
+}
