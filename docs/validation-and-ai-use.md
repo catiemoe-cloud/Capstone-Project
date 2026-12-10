@@ -86,12 +86,27 @@ Portfolio weights: BIL 70%, IEF 0%, LQD 0%, ACWI 20%, AAPL 10%
 
 ## Locked Changed-Input Record — student-only, AI closed
 
-> I must write this section myself with AI closed, commit and push it before the final changed-input run, then add the actual result. No prediction has been written here by AI.
+> The prediction below was written by me with AI closed. It is committed and pushed before I run the changed input. The actual-result section remains blank until the AI-off test is complete.
 
-- Timestamp and starting commit: **[I will complete]**
-- Exact input, old value, and new value: **[I will complete]**
-- Expected numeric change and decision effect: **[I will complete]**
-- Why this is the highest-risk load-bearing input: **[I will complete]**
-- Actual output, decision effect, and diagnosis: **[I will complete after the run]**
+### AI-off prediction
 
-The app deliberately provides two possible test paths: selecting a different available 10-K fiscal year changes the shared corporate state/cap, and selecting the missing-operating-cash-flow probe tests safe deferral. I must choose a new, unobserved test condition and make my own pre-run prediction rather than reuse a displayed result.
+- AI-off timestamp: December 10, 2026, 12:55 PM EST
+- Starting repository commit: `cc4eadf80d61850b162691a236bdf3195f7b0e2b`
+- App settings held fixed: I would keep the fiscal year at FY2026-09-26, use all 59 monthly return observations, and keep Apple in the Green state with a 10% AAPL cap. The only input I would change is annual portfolio cost.
+- Exact input changed and units: I would change the annual portfolio cost, measured in basis points per year.
+- Old value: The current cost is 0 bps.
+- New value: I would test 375 bps, which equals 3.75% per year.
+- Expected numeric effect: I predict the net-return estimate would move from about 6.80% to approximately 6.84%. This prediction is based on the app’s formula: net return = gross historical return − annual cost. At 375 bps, the optimizer would need to select a higher-gross-return mix. If its gross return is about 10.59%, then 10.59% - 3.75% = 6.84%. So the net return would rise by about 0.04 percentage points, but only because the portfolio would take on more market exposure to offset the higher cost.
+- Expected allocation effect: I predict BIL would decrease from 70% to about 20%, while ACWI would increase from 20% to about 70%. AAPL would likely stay at 10% because its Green-state cap is fixed. This makes sense because ACWI has a higher historical return than BIL, so the optimizer would need more ACWI to keep the net return above the 6.5% requirement after subtracting the 3.75% cost.
+- Feasibility: I predict the portfolio would still be feasible because the estimated net return of about 6.84% would still be above the app’s 6.5% target.
+- Expected decision effect: I predict the action and verdict would stay committee review/approve for monitored pilot. The cost would be much higher, but the portfolio would still meet the return target. Apple’s leverage review flag also would not change because the fiscal-year filing inputs are being held fixed.
+- Why annual cost is a high-risk assumption: Annual cost is high risk because the original portfolio only clears the 6.5% target by around 0.30 percentage points. A higher cost directly lowers net return through the formula above, so the optimizer has to make major allocation changes to compensate. In this example, it would shift heavily from BIL into ACWI, increasing market risk. Since the app’s documented breakpoint is 425 bps, I would expect a small additional increase beyond 375 bps to potentially make the portfolio infeasible and change the system verdict to DEFER.
+
+### Actual AI-off result — do not complete until after the run
+
+- Run timestamp: **[I will complete after the run]**
+- Before-output location or screenshot: **[I will complete after the run]**
+- After-output location or screenshot: **[I will complete after the run]**
+- Actual numeric and allocation effect: **[I will complete after the run]**
+- Actual action and system-verdict effect: **[I will complete after the run]**
+- Did the result match my prediction? Why or why not?: **[I will complete after the run]**
