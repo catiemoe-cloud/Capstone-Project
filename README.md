@@ -17,6 +17,17 @@ Apple’s filing-based cash-quality state is a material input: it controls the m
 Apple 10-K cash-quality state -> AAPL maximum candidate weight -> constrained portfolio result
 ```
 
+## What I reused and repaired
+
+This Capstone builds on prior course work instead of presenting an unrelated third system.
+
+| Prior component | Reused foundation | Capstone repair or improvement |
+|---|---|---|
+| Project 1 — Apple corporate-finance analysis | Apple filing-based operating and cash-flow analysis, plus the practice of validating reported values against the 10-K. | Replaced the stale Project 1 valuation/price comparison with retained FY2022–FY2026 SEC annual facts. The app calculates cash conversion and owner earnings, keeps missing facts as `Not known`, and separates leverage review from cash quality. |
+| Project 2 — cautious-growth portfolio | Retained monthly-price data, historical return/volatility calculations, transparent five-point constrained search, mandate checks, and stress-testing approach. | Added AAPL as a guarded satellite sleeve whose maximum weight comes from the filing state. Added a no-feasible-portfolio result, a net-of-cost breakpoint, state-by-cost sensitivity, and a visible standalone-versus-ACWI look-through limitation. |
+
+The result is intentionally not an AI-generated portfolio. Code applies the committee’s disclosed constraints; the bounded AI component explains the printed cash-quality and leverage tension, then its numeric claims are audited before use.
+
 ## Current default result
 
 Using fiscal year ended September 26, 2026, all 59 monthly returns from October 2021 through September 2026, and zero stated annual cost:
