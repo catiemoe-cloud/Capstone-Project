@@ -86,7 +86,7 @@ Portfolio weights: BIL 70%, IEF 0%, LQD 0%, ACWI 20%, AAPL 10%
 
 ## Locked Changed-Input Record — student-only, AI closed
 
-> The prediction below was written by me with AI closed. It is committed and pushed before I run the changed input. The actual-result section remains blank until the AI-off test is complete.
+> The prediction below was written by me with AI closed and committed and pushed before I ran the changed input. The completed actual-result section records the AI-off test outcome.
 
 ### AI-off prediction
 
