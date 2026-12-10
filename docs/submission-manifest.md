@@ -4,7 +4,7 @@ Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, d
 
 **Repository:** <https://github.com/catiemoe-cloud/Capstone-Project>  
 **Branch:** `main`  
-**Current baseline commit:** `ad2275a837068bf926c6c286436997f8b61fc5a0`
+**Initial runnable-system commit:** `ad2275a837068bf926c6c286436997f8b61fc5a0` (the manifest links were added in the following commit)
 
 | Required item | Location | Status |
 |---|---|---|
