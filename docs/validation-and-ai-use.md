@@ -30,6 +30,7 @@ Default run: FY2026 filing selection, all 59 monthly returns, 0 basis-point cost
 | Cost breakpoint | With FY2026 Green state, all-history returns, full 10% AAPL cap, and a disclosed 25-bp cost grid, 400 bps is the last feasible point and 425 bps is the first infeasible point. | `test_cost_breakpoint_is_reproducible_on_the_disclosed_grid`; Stress and validation tab |
 | State-by-cost sensitivity | Green/10%, Amber/5%, and Red/Not known/0% design caps are recomputed at 0, 100, 200, 300, 400, 425, and 500 bps. Every feasible row keeps AAPL at or below its stated cap. | `test_state_cost_sensitivity_respects_each_disclosed_cap`; Stress and validation tab |
 | App execution | Streamlit `AppTest` opened all five tabs without exceptions; FY2025, 500-bp cost, and missing-input probe were exercised. | December 9, 2026 local verification |
+| Clean-clone portability | A fresh clone of the public repository passed all nine direct tests and launched Streamlit with the README’s `python -m streamlit run app.py` command. | December 10, 2026 developer verification; `docs/cold-run.md`. This is not a substitute for the required independent reviewer cold run. |
 | Numeric guard behavior | A packet-supported memo produced no unsupported numeric tokens; a deliberate challenge string containing 12% and 15% was flagged. | Direct `ai_guard.audit_numbers` check, December 9, 2026. This is a guard test, not the required final saved AI response. |
 
 ## Material AI-use record

@@ -45,18 +45,64 @@ The 6.5% historical net-return target is an educational design parameter inherit
 
 The 10% and 5% caps are design constraints. They do not come from Apple’s filing.
 
-## Run
+## Run the app from GitHub
 
-From this `Capstone project` folder:
+The default app is fully local and portable: it uses only the retained files in this repository. It does **not** need an API key, login, database, or local file path from my computer.
+
+**Requirements:** Git and Python 3.10 or newer. Install Python from [python.org](https://www.python.org/downloads/) if `python3 --version` (macOS/Linux) or `py --version` (Windows) is unavailable.
+
+### macOS or Linux
+
+Open Terminal and paste these commands one at a time:
 
 ```bash
+git clone https://github.com/catiemoe-cloud/Capstone-Project.git
+cd Capstone-Project
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
-No API key, login, or download is needed for the default run because the cited data snapshots are retained in `data/`.
+Streamlit will print a local address, normally `http://localhost:8501`. Open that address in a browser if it does not open automatically. Leave the Terminal running while using the app; press `Ctrl+C` in that Terminal to stop it.
+
+### Windows PowerShell
+
+Open **PowerShell** and paste these commands one at a time:
+
+```powershell
+git clone https://github.com/catiemoe-cloud/Capstone-Project.git
+cd Capstone-Project
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+py -m pip install --upgrade pip
+py -m pip install -r requirements.txt
+py -m streamlit run app.py
+```
+
+If PowerShell blocks activation, run this once in that PowerShell window, then repeat the activation line:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+### Confirm the clone before opening the app
+
+From the cloned `Capstone-Project` folder, run:
+
+```bash
+python3 test_capstone.py
+```
+
+On Windows, use `py test_capstone.py` instead. The expected result is **nine PASS lines**. This test does not require internet access after the repository has been cloned.
+
+## Troubleshooting
+
+- **`git: command not found`** — install Git from [git-scm.com](https://git-scm.com/downloads), then reopen Terminal or PowerShell.
+- **`No module named streamlit`** — activate `.venv` again, then run `python -m pip install -r requirements.txt` (or `py -m pip install -r requirements.txt` on Windows).
+- **`Address already in use`** — run `python -m streamlit run app.py --server.port 8502`, then open `http://localhost:8502`.
+- **A data-file error** — confirm that the command is being run inside the cloned `Capstone-Project` folder and that `data/` was not moved or renamed.
 
 ## Test
 
