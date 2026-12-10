@@ -4,15 +4,18 @@
 
 - Reviewer: Allie Vinatieri
 - Access route: I emailed Allie the public Capstone repository link.
-- Date reported: December 10, 2026
+- Date and approximate time: Thursday, December 10, 2026, approximately 12:30 PM
+- Environment: Windows computer; followed the Windows PowerShell instructions in the README.
 - Starting commit hash: not recorded by reviewer.
-- Exact command(s): Allie followed the README clone/setup/run instructions; the exact terminal text was not retained.
-- Elapsed time to visible result: not recorded by reviewer.
-- First failure: none reported.
-- Repair or limitation: no repair was needed.
-- Result: Allie successfully ran the Streamlit app from the shared repository without my assistance.
+- Run sequence: cloned the repository, created and activated the Python virtual environment, installed `requirements.txt`, and started the app with the README’s Windows command sequence. The literal terminal transcript was not retained.
+- Elapsed time to visible result: approximately two minutes to locate the README directions and complete the setup/run steps.
+- First failure: none. No errors were reported.
+- Repair or limitation: no repair was needed. The automated test command was not run during this cold run, so this record does not claim that Allie independently observed the nine-test result.
+- Visible result: the full Streamlit dashboard loaded. I observed the Portfolio decision, Apple 10-K evidence, Stress and validation, AI memo guard, and Data card and audit trail tabs on Allie’s screen.
+- Interactive check: Allie increased the **Annual Portfolio Cost** input. The app recalculated and displayed updated portfolio values without error.
+- Result: successful external cold run; the repository’s README instructions produced a working, interactive app on a Windows device.
 
-This is an external successful cold run. The omitted command, elapsed-time, and commit details are explicitly marked as not recorded rather than reconstructed after the fact.
+This is an external successful cold run. The starting commit and literal terminal transcript were not retained and are explicitly marked as unavailable rather than reconstructed after the fact.
 
 ## Clean-clone portability check — developer verification
 

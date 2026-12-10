@@ -20,7 +20,7 @@ Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, d
 | Launch post | [launch-post.md](launch-post.md) | Draft ready; final link/publish choice pending |
 | Visible executed output | [visible_output.md](../outputs/visible_output.md) | Complete default run |
 | Automated checks | [test_capstone.py](../test_capstone.py) | Complete; nine direct tests, including cross-component contradiction, cost breakpoint, and state-by-cost cap sensitivity |
-| Cold-run evidence | [cold-run.md](cold-run.md) | External successful run by Allie Vinatieri; missing command, elapsed-time, and commit details are transparently noted |
+| Cold-run evidence | [cold-run.md](cold-run.md) | External successful Windows run by Allie Vinatieri; dashboard and cost-control recalculation observed; starting commit and literal terminal transcript not retained |
 | Locked Changed-Input Record | [validation-and-ai-use.md](validation-and-ai-use.md) | Pending student-authored AI-off prediction and executed result |
 | AI component prompt/output/challenge | [validation-and-ai-use.md](validation-and-ai-use.md), [ai_guard.py](../ai_guard.py) (`build_prompt`, `audit_numbers`) | Complete; exact prompt, accepted response, challenged response, audit result, and disposition retained |
 | Video 1 and corrected transcript | `videos/` | Pending recording |
