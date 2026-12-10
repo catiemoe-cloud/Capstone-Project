@@ -128,7 +128,7 @@ The **Stress and validation** tab adds two decision-relevant additions beyond th
 - A cost breakpoint test finds the last feasible and first infeasible annual cost on a 25-basis-point grid.
 - A state-by-cost sensitivity table and chart show how the Green (10%), Amber (5%), and Red/Not known (0%) design caps interact with costs. These are sensitivity scenarios, not claims that Apple has every state.
 
-For a future Locked Changed-Input Record, write your own prediction with AI closed, commit it, then use the **10-K fiscal year end** control to change FY2026 to FY2025. The state changes from Green/10% cap to Amber/5% cap. Do not use this already-known result as a final prediction; select a new student-authored test condition before submission.
+The completed AI-off Locked Changed-Input Record is in [docs/validation-and-ai-use.md](docs/validation-and-ai-use.md). It tests a previously unreported 375-bp annual-cost scenario after the prediction-only commit was pushed, and it records the before/after output locations, allocation changes, decision effect, and explanation.
 
 ## Data card and lineage
 

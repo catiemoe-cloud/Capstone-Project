@@ -104,9 +104,12 @@ Portfolio weights: BIL 70%, IEF 0%, LQD 0%, ACWI 20%, AAPL 10%
 
 ### Actual AI-off result — do not complete until after the run
 
-- Run timestamp: **[I will complete after the run]**
-- Before-output location or screenshot: **[I will complete after the run]**
-- After-output location or screenshot: **[I will complete after the run]**
-- Actual numeric and allocation effect: **[I will complete after the run]**
-- Actual action and system-verdict effect: **[I will complete after the run]**
-- Did the result match my prediction? Why or why not?: **[I will complete after the run]**
+- Run timestamp: December 10, 2026, 1:13 PM EST
+- Before-output location: Portfolio decision tab, Selected constrained portfolio section, with annual cost at 0 bps.
+- Baseline at 0 bps: net-return estimate 6.80%; volatility 4.98%; BIL 70%, IEF 0%, LQD 0%, ACWI 20%, AAPL 10%; investment action `COMMITTEE REVIEW`; system verdict `APPROVE FOR MONITORED PILOT`.
+- After-output location: Portfolio decision tab, Selected constrained portfolio section, with annual cost at 375 bps.
+- Actual result at 375 bps (3.75% annually): net-return estimate 6.84%; volatility 12.11%; BIL 20%, IEF 0%, LQD 0%, ACWI 70%, AAPL 10%.
+- Feasibility and constraints: feasible; the portfolio still passed the 6.5% net-return target and all allocation constraints.
+- Actual action and system-verdict effect: investment action remained `COMMITTEE REVIEW`; system verdict remained `APPROVE FOR MONITORED PILOT`.
+- Did the result match my prediction?: Yes. I predicted that the portfolio would remain feasible, keep the same action and verdict, reduce BIL from 70% to about 20%, increase ACWI from 20% to about 70%, and keep AAPL at 10%. Those predictions matched the actual result.
+- Why net return increased despite the higher cost: The app uses the formula net return = gross return − annual cost. To absorb the 3.75% annual cost and still clear the 6.5% target, the optimizer moved much more of the portfolio into ACWI, which has a higher historical return but also much higher volatility. That is why net return increased slightly from 6.80% to 6.84%, while volatility jumped from 4.98% to 12.11%.
