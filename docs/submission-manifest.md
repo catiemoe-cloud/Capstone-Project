@@ -2,23 +2,27 @@
 
 Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, debugging, and documentation drafting; the analysis and decision are mine. Education, not investment advice.
 
+**Repository:** <https://github.com/catiemoe-cloud/Capstone-Project>  
+**Branch:** `main`  
+**Current baseline commit:** `ad2275a837068bf926c6c286436997f8b61fc5a0`
+
 | Required item | Location | Status |
 |---|---|---|
-| Runnable app and setup | `README.md`, `app.py`, `requirements.txt` | Complete and locally tested |
-| Corporate logic | `corporate.py`, `data/aapl_10k_facts.json` | Complete; source-backed |
-| Investment logic | `portfolio_capstone.py`, `data/prices.csv` | Complete; source-backed |
-| Decision memo | `docs/decision-memo.md` | Complete baseline |
-| Validation and AI-use record | `docs/validation-and-ai-use.md` | Complete except for the student-only Locked Changed-Input Record |
-| Evidence graph | `docs/evidence-graph.md`, `docs/evidence_graph.csv` | Complete baseline; update with final AI/cold-run evidence before submission |
-| Interface audit | `docs/interface-audit.md` | Complete baseline |
-| Failure budget | `docs/failure-budget.md` | Complete baseline |
-| Feedback-prevention audit | `docs/feedback-prevention-audit.md` | Complete |
-| Launch post | `docs/launch-post.md` | Draft ready; final link/publish choice pending |
-| Visible executed output | `outputs/visible_output.md` | Complete default run |
-| Automated checks | `test_capstone.py` | Complete; nine direct tests, including cross-component contradiction, cost breakpoint, and state-by-cost cap sensitivity |
-| Cold-run evidence | `docs/cold-run.md` | Pending a clean reviewer run |
-| Locked Changed-Input Record | `docs/validation-and-ai-use.md` | Pending student-authored AI-off prediction and executed result |
-| AI component prompt/output/challenge | `docs/validation-and-ai-use.md`, `ai_guard.py` (`build_prompt`, `audit_numbers`), AI Memo Guard tab | Complete; exact prompt, accepted response, challenged response, audit result, and disposition retained |
+| Runnable app and setup | [README](../README.md), [app](../app.py), [requirements](../requirements.txt) | Complete and locally tested |
+| Corporate logic | [corporate.py](../corporate.py), [SEC snapshot](../data/aapl_10k_facts.json) | Complete; source-backed |
+| Investment logic | [portfolio_capstone.py](../portfolio_capstone.py), [prices](../data/prices.csv) | Complete; source-backed |
+| Decision memo | [decision-memo.md](decision-memo.md) | Complete baseline |
+| Validation and AI-use record | [validation-and-ai-use.md](validation-and-ai-use.md) | Complete except for the student-only Locked Changed-Input Record |
+| Evidence graph | [evidence graph](evidence-graph.md), [CSV](evidence_graph.csv) | Complete baseline; update with final cold-run evidence before submission |
+| Interface audit | [interface-audit.md](interface-audit.md) | Complete baseline |
+| Failure budget | [failure-budget.md](failure-budget.md) | Complete baseline |
+| Feedback-prevention audit | [feedback-prevention-audit.md](feedback-prevention-audit.md) | Complete |
+| Launch post | [launch-post.md](launch-post.md) | Draft ready; final link/publish choice pending |
+| Visible executed output | [visible_output.md](../outputs/visible_output.md) | Complete default run |
+| Automated checks | [test_capstone.py](../test_capstone.py) | Complete; nine direct tests, including cross-component contradiction, cost breakpoint, and state-by-cost cap sensitivity |
+| Cold-run evidence | [cold-run.md](cold-run.md) | Pending a clean reviewer run |
+| Locked Changed-Input Record | [validation-and-ai-use.md](validation-and-ai-use.md) | Pending student-authored AI-off prediction and executed result |
+| AI component prompt/output/challenge | [validation-and-ai-use.md](validation-and-ai-use.md), [ai_guard.py](../ai_guard.py) (`build_prompt`, `audit_numbers`) | Complete; exact prompt, accepted response, challenged response, audit result, and disposition retained |
 | Video 1 and corrected transcript | `videos/` | Pending recording |
 | Video 2 and corrected transcript | `videos/` | Pending recording |
 | Video 3 and corrected transcript | `videos/` | Pending recording |
