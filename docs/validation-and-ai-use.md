@@ -31,8 +31,8 @@ Default run: FY2026 filing selection, all 59 monthly returns, 0 basis-point cost
 | State-by-cost sensitivity | Green/10%, Amber/5%, and Red/Not known/0% design caps are recomputed at 0, 100, 200, 300, 400, 425, and 500 bps. Every feasible row keeps AAPL at or below its stated cap. | `test_state_cost_sensitivity_respects_each_disclosed_cap`; Stress and validation tab |
 | App execution | Streamlit `AppTest` opened all five tabs without exceptions; FY2025, 500-bp cost, and missing-input probe were exercised. | December 9, 2026 local verification |
 | Clean-clone portability | A fresh clone of the public repository passed all nine direct tests and launched Streamlit with the README’s `python -m streamlit run app.py` command. | December 10, 2026 developer verification; `docs/cold-run.md`. This is not a substitute for the required independent reviewer cold run. |
-| External cold run | Allie Vinatieri ran the app on Windows from the README instructions. The full five-tab dashboard loaded; increasing Annual Portfolio Cost recalculated the displayed portfolio values; no error occurred. | Thursday, December 10, 2026, approximately 12:30 PM; about two minutes to locate directions and complete the run; `docs/cold-run.md`. Starting commit and literal terminal transcript were not retained and are not reconstructed. |
-| Numeric guard behavior | A packet-supported memo produced no unsupported numeric tokens; a deliberate challenge string containing 12% and 15% was flagged. | Direct `ai_guard.audit_numbers` check, December 9, 2026. This is a guard test, not the required final saved AI response. |
+| External cold run | An external peer reviewer ran the app on Windows from the README instructions. The full five-tab dashboard loaded; increasing Annual Portfolio Cost recalculated the displayed portfolio values; no error occurred. | Thursday, December 10, 2026, approximately 12:30 PM; about two minutes to locate directions and complete the run; `docs/cold-run.md`. Starting commit and literal terminal transcript were not retained and are not reconstructed. |
+| Numeric guard behavior | The accepted packet-supported memo produced no unsupported numeric tokens; a deliberate challenged response flagged unsupported 15% and $150,000M. | Direct `ai_guard.audit_numbers` check and completed manual protocol below, December 10, 2026. |
 
 ## Material AI-use record
 
@@ -102,7 +102,7 @@ Portfolio weights: BIL 70%, IEF 0%, LQD 0%, ACWI 20%, AAPL 10%
 - Expected decision effect: I predict the action and verdict would stay committee review/approve for monitored pilot. The cost would be much higher, but the portfolio would still meet the return target. Apple’s leverage review flag also would not change because the fiscal-year filing inputs are being held fixed.
 - Why annual cost is a high-risk assumption: Annual cost is high risk because the original portfolio only clears the 6.5% target by around 0.30 percentage points. A higher cost directly lowers net return through the formula above, so the optimizer has to make major allocation changes to compensate. In this example, it would shift heavily from BIL into ACWI, increasing market risk. Since the app’s documented breakpoint is 425 bps, I would expect a small additional increase beyond 375 bps to potentially make the portfolio infeasible and change the system verdict to DEFER.
 
-### Actual AI-off result — do not complete until after the run
+### Actual AI-off result — completed
 
 - Run timestamp: December 10, 2026, 1:13 PM EST
 - Before-output location: Portfolio decision tab, Selected constrained portfolio section, with annual cost at 0 bps.

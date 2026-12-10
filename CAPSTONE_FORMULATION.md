@@ -138,4 +138,4 @@ FY2026 liabilities/equity = 2.61x > proposed 2.00x review threshold
 
 - Reported 10-K values, formulas, and calculated states must be separated visually from design thresholds and future return estimates.
 - AAPL monthly price history must be sourced, dated, and recorded before it enters the Project 2 return estimator. Do not invent an AAPL return series.
-- The student must later write the final Locked Changed-Input prediction with AI closed before running it. This document is not that prediction.
+- The completed AI-off Locked Changed-Input Record is retained in `docs/validation-and-ai-use.md`: a 375-bp annual-cost test was predicted and committed before the run, then recorded with its actual allocation, volatility, and decision effect.

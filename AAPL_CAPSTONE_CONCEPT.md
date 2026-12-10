@@ -129,11 +129,9 @@ This tests whether the investment component fails safely rather than making up a
 
 Show that the cash-quality gate is Green while the leverage screen is Review. Verify that the integrated recommendation remains a bounded pilot rather than treating a cash-quality pass as unconditional approval.
 
-### Locked Changed-Input Record
+### Completed Locked Changed-Input Record
 
-Do not write the final prediction during an AI-assisted chat. Later, with AI closed, choose one exact load-bearing input, commit the prediction before running it, and preserve the result.
-
-A suitable future test could change the selected filing from FY2026 to FY2025. FY2025 cash conversion is 0.995x, versus 1.098x in FY2026, so the test can show whether the signal state and AAPL cap react as the rules require. The student must independently choose and write the final prediction, exact expected output, and decision effect.
+The final AI-off test changed annual portfolio cost from 0 to 375 basis points while holding the FY2026 Green state, 10% AAPL cap, and all-history return window fixed. The prediction-only commit preceded the run. The actual result remained feasible and kept the same action/verdict, while BIL moved from 70% to 20%, ACWI moved from 20% to 70%, and volatility rose from 4.98% to 12.11%. The complete record is in `docs/validation-and-ai-use.md`.
 
 ## Proposed committee ask
 
@@ -144,9 +142,9 @@ A suitable future test could change the selected filing from FY2026 to FY2025. F
 - SEC EDGAR company facts: <https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json>
 - SEC company ticker/CIK file: <https://www.sec.gov/files/company_tickers.json>
 
-## Next build decisions
+## Resolved build decisions
 
-1. Confirm whether the core portfolio remains BIL/IEF/LQD/ACWI plus an AAPL satellite.
-2. Choose the AAPL maximum weight: 10% is a starting design proposal, not an established fact.
-3. Decide whether the system-level outcome should be **Pilot** or **Revise** when cash quality is Green but leverage is Review.
-4. Select the exact AI explanation prompt and output guard.
+1. The core remains BIL/IEF/LQD/ACWI with a guarded standalone AAPL satellite sleeve.
+2. The documented design caps are Green 10%, Amber 5%, and Red/Not known 0%.
+3. Green cash quality plus Review leverage produces `COMMITTEE REVIEW` for the investment action and `APPROVE FOR MONITORED PILOT` for the system verdict.
+4. The exact bounded AI prompt, accepted response, rejected challenge, and number guard are retained in `docs/validation-and-ai-use.md`.

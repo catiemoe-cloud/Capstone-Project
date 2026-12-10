@@ -13,24 +13,24 @@ Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, d
 | Investment logic | [portfolio_capstone.py](../portfolio_capstone.py), [prices](../data/prices.csv) | Complete; source-backed |
 | Decision memo | [decision-memo.md](decision-memo.md) | Complete baseline |
 | Validation and AI-use record | [validation-and-ai-use.md](validation-and-ai-use.md) | Complete; includes AI-use guard/challenge and completed AI-off Locked Changed-Input Record |
-| Evidence graph | [evidence graph](evidence-graph.md), [CSV](evidence_graph.csv) | Complete baseline; update with final cold-run evidence before submission |
+| Evidence graph | [evidence graph](evidence-graph.md), [CSV](evidence_graph.csv) | Complete; includes source-backed claims, contradiction test, AI guard, and completed AI-off cost test |
 | Interface audit | [interface-audit.md](interface-audit.md) | Complete baseline |
 | Failure budget | [failure-budget.md](failure-budget.md) | Complete baseline |
 | Feedback-prevention audit | [feedback-prevention-audit.md](feedback-prevention-audit.md) | Complete |
-| Launch post | [launch-post.md](launch-post.md) | Draft ready; final link/publish choice pending |
+| Launch post | [launch-post.md](launch-post.md) | Complete draft; publication is optional and not graded |
 | Visible executed output | [visible_output.md](../outputs/visible_output.md) | Complete default run |
 | Automated checks | [test_capstone.py](../test_capstone.py) | Complete; nine direct tests, including cross-component contradiction, cost breakpoint, and state-by-cost cap sensitivity |
-| Cold-run evidence | [cold-run.md](cold-run.md) | External successful Windows run by Allie Vinatieri; dashboard and cost-control recalculation observed; starting commit and literal terminal transcript not retained |
+| Cold-run evidence | [cold-run.md](cold-run.md) | External successful Windows run; dashboard and cost-control recalculation observed; starting commit and literal terminal transcript not retained |
 | Locked Changed-Input Record | [validation-and-ai-use.md](validation-and-ai-use.md) | Complete; prediction-only commit `18f7bba` was pushed before the 375-bp run, with actual result and decision effect recorded |
 | AI component prompt/output/challenge | [validation-and-ai-use.md](validation-and-ai-use.md), [ai_guard.py](../ai_guard.py) (`build_prompt`, `audit_numbers`) | Complete; exact prompt, accepted response, challenged response, audit result, and disposition retained |
 | Video 1 and corrected transcript | `videos/` | Pending recording |
 | Video 2 and corrected transcript | `videos/` | Pending recording |
 | Video 3 and corrected transcript | `videos/` | Pending recording |
-| Final repository and Brightspace links | Submission comments | Pending repository decision and upload |
+| Final repository and Brightspace links | [Capstone repository](https://github.com/catiemoe-cloud/Capstone-Project); Brightspace submission comments | Repository complete; Brightspace submission occurs after the excluded video/transcript deliverables are ready |
 
 ## Final pre-submission checks
 
 - Re-run `python3 test_capstone.py` and start the app using the README command.
 - Compare every displayed number with `outputs/visible_output.md` after the final changes.
-- Obtain a cold run from a reviewer and record their exact command, time, outcome, and any repair.
+- Confirm the retained external cold-run evidence still matches the final committed app.
 - Create three face-on-camera videos with captions/transcripts and the required AI/ownership/education opening statement.

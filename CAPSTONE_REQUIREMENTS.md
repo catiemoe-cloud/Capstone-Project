@@ -156,15 +156,19 @@ Attach the same Markdown files used in the repository to Brightspace. The final 
 8. **Record last.** Reconcile all numbers and dates across the app, output, memo, validation record, videos, and transcripts before recording.
 9. **Cold review.** Verify all links from a logged-out browser or second account and confirm the Brightspace receipt after submission.
 
-## Decisions still needed from you
+## Resolved implementation decisions
 
-- Which Project 1 corporate component will be reused?
-- Which Project 2 investment component will be reused?
-- What specific material input will connect them?
-- Who is the intended committee/user?
-- What action and system-level verdict should the app evaluate?
-- What generative-AI task is genuinely load-bearing but bounded enough to guard and challenge?
-- What is the highest-risk shared-input or cross-component contradiction to test?
+| Required decision | Final Capstone implementation |
+|---|---|
+| Project 1 corporate component reused | Apple 10-K cash-flow analysis and filing-validation pattern; the stale Project 1 valuation/price comparison is excluded. |
+| Project 2 investment component reused | Cautious-growth constrained portfolio search, mandate checks, retained monthly prices, and stress-testing approach. |
+| Material shared input | Apple cash-quality state sets the maximum permitted standalone AAPL sleeve. |
+| Intended user | Buy-side investment committee with a 3–5-year cautious-growth horizon and quarterly review. |
+| Action and system verdict | `COMMITTEE REVIEW` for the bounded AAPL candidate; `APPROVE FOR MONITORED PILOT` for decision use under the documented conditions. |
+| Load-bearing AI task | Bounded committee explanation in `ai_guard.py`, audited by `audit_numbers()` against a code-generated evidence packet. |
+| Highest-risk shared-input / contradiction test | Missing cash-flow fact fails safe to 0% AAPL and `DEFER`; Green cash quality plus Review leverage requires committee review rather than unconditional approval. |
+
+The completed AI-off 375-bp cost test, external cold run, and AI guard challenge are retained in `docs/validation-and-ai-use.md` and `docs/cold-run.md`.
 
 ## Provided course starter resources
 
