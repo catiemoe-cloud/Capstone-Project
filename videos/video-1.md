@@ -1,6 +1,6 @@
 # Video 1 — Build, AI Use, and Evidence Check
 
-**YouTube:** Pending recording and upload.
+**YouTube:** https://youtu.be/3-mV_8-M24k
 
 ## Corrected captions
 
