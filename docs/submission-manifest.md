@@ -25,7 +25,7 @@ Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, d
 | AI component prompt/output/challenge | [validation-and-ai-use.md](validation-and-ai-use.md), [ai_guard.py](../ai_guard.py) (`build_prompt`, `audit_numbers`) | Complete; exact prompt, accepted response, challenged response, audit result, and disposition retained |
 | Video 1 and corrected transcript | [recording script](../scripts/video-1-recording-script.md); [video record](../videos/video-1.md); [corrected transcript](../transcripts/transcript-video-1.txt) | Complete; YouTube link and corrected timestamped transcript retained |
 | Video 2 and corrected transcript | [recording script](../scripts/video-2-recording-script.md); [video record](../videos/video-2.md); `transcripts/` | Recording script ready; YouTube link and corrected verbatim transcript pending recording |
-| Video 3 and corrected transcript | [recording script](../scripts/video-3-recording-script.md); [video record](../videos/video-3.md); `transcripts/` | Recording script ready; YouTube link and corrected verbatim transcript pending recording |
+| Video 3 and corrected transcript | [recording script](../scripts/video-3-recording-script.md); [video record](../videos/video-3.md); [corrected transcript](../transcripts/transcript-video-3.txt) | Complete; YouTube link and corrected timestamped transcript retained |
 | Final repository and Brightspace links | [Capstone repository](https://github.com/catiemoe-cloud/Capstone-Project); Brightspace submission comments | Repository complete; Brightspace submission occurs after the excluded video/transcript deliverables are ready |
 
 ## Final pre-submission checks

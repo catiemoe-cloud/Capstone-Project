@@ -1,0 +1,18 @@
+VIDEO 3 — INVESTMENT COMMITTEE PRESENTATION
+
+YouTube: https://youtu.be/mOlrm0-ZlWs
+Duration: 2:48
+
+Corrected transcript prepared from the YouTube caption file. Corrections are limited to clear captioning, capitalization, ticker, model-name, and financial-number errors.
+
+[0:00] Beginning Video 3, I want to preface that I built this Capstone with Codex, GPT-5.6-Terra medium, for coding, research organization, debugging, and documentation drafting. The analysis and committee decision are mine. This is for education, not investment advice.
+
+[0:20] Beginning with the committee decision, my recommendation is to approve this system for a monitored pilot while requiring Committee Review before any direct Apple implementation. The permitted standalone Apple range is 0% to 10%, based on the filing-derived cap and subject to an ACWI holdings look-through. This is not an order to buy Apple or a return forecast.
+
+[0:45] Now looking at the Apple 10-K evidence tab, this shows the Apple filings behind the cap. For fiscal year 2026, Apple reported $145,097 million in operating cash flow, $132,175 million in net income, and $9,041 million in capital spending. This app calculates $136,056 million in owner earnings and 1.098x cash conversion.
+
+[1:20] Those results produce a Green cash-quality state and permit a maximum 10% standalone Apple sleeve, but liabilities to equity are 2.61x, above the app’s 2.0x review threshold. Strong cash generation does not erase that balance-sheet concern, which is why the action remains Committee Review.
+
+[1:44] Returning to the Portfolio decision tab, at zero annual cost, the lowest-volatility feasible portfolio is 70% BIL, 20% ACWI, and 10% AAPL. Its historical net-return estimate is 6.80%, and annualized volatility is 4.98%. The app checks the 6.5% historical net-return target, the 10% BIL liquidity floor, the 70% maximum sleeve rule, long-only weights, and the filing-based AAPL cap. All of those displayed rules pass.
+
+[2:20] Overall, my final recommendation is to approve the app for monitored committee use, not to automatically approve an Apple purchase. Apple can stay within the 0% to 10% standalone range only if the committee reviews the 2.61x leverage concern and confirms Apple’s total exposure through ACWI. The app gives the committee a structured starting point, but the final decision still depends on that review and on updated filing evidence.
