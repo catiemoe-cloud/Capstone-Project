@@ -17,7 +17,7 @@ Built with **Codex (GPT-5.6-Terra medium)** for coding, research organization, d
 | Interface audit | [interface-audit.md](interface-audit.md) | Complete |
 | Failure budget | [failure-budget.md](failure-budget.md) | Complete |
 | Feedback-prevention audit | [feedback-prevention-audit.md](feedback-prevention-audit.md) | Complete |
-| Launch post | [launch-post.md](launch-post.md) | Complete draft; publication is optional and not graded |
+| Launch post | [launch-post.md](launch-post.md) | Complete; publication is optional and not graded |
 | Visible executed output | [visible_output.md](../outputs/visible_output.md) | Complete default run |
 | Automated checks | [test_capstone.py](../test_capstone.py) | Complete; nine direct tests, including cross-component contradiction, cost breakpoint, and state-by-cost cap sensitivity |
 | Cold-run evidence | [cold-run.md](cold-run.md) | External successful Windows run; dashboard and cost-control recalculation observed; starting commit and literal terminal transcript not retained |
