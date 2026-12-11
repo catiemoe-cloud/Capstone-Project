@@ -1,6 +1,6 @@
 # Video 3 — Investment Committee Presentation
 
-**YouTube:** Pending recording and upload.
+**YouTube:** https://youtu.be/mOlrm0-ZlWs
 
 ## Corrected captions
 
