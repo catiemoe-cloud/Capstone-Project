@@ -1,6 +1,6 @@
 # Video 2 — Technical Walkthrough and Validation
 
-**YouTube:** Pending recording and upload.
+**YouTube:** https://youtu.be/e3FL2f1EBLw
 
 ## Corrected captions
 
