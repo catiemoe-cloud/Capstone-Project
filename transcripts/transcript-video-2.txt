@@ -1,0 +1,30 @@
+VIDEO 2 — TECHNICAL WALKTHROUGH AND VALIDATION
+
+YouTube: https://youtu.be/e3FL2f1EBLw
+Duration: 6:24
+
+Corrected transcript prepared from the YouTube caption file. Corrections are limited to clear captioning, capitalization, filenames, ticker, model-name, and financial-number errors.
+
+[0:00] Beginning Video 2, I want to preface again that I built this project with Codex, GPT-5.6-Terra medium, for coding, research organization, debugging, and documentation drafting. The analysis and committee decision are mine, and this is for education, not investment advice.
+
+[0:19] Looking at the reproducibility of my project, this project is designed to run on any computer. The README shows how to clone the repository, create a virtual environment, install the pinned requirements, run the nine direct tests, and start the Streamlit app. The default app uses retained data, so it does not need an API key, paid data service, or a path from my computer. An external reviewer, a classmate, successfully was able to run the app on Windows from these instructions and change the annual-cost input without getting an error.
+
+[0:54] Now looking at the corporate component of my project under the `aapl_10k_facts.json` file, this is where the retained Apple 10-K data file is. It contains annual SEC EDGAR facts in millions of dollars and keeps XBRL tags.
+
+[1:16] This next file, `corporate.py`, turns those filing facts into the corporate result. It calculates owner earnings as operating cash flow minus capital spending and cash conversion as operating cash flow divided by net income. For fiscal year 2026, owner earnings are $136,056 million and cash conversion is 1.098x. This creates the Green state and permits a 10% AAPL cap. If a required filing value is missing, the system does not estimate it. It becomes Not known, the AAPL cap becomes 0%, and the action is Defer.
+
+[2:00] Now moving on to my `portfolio_capstone.py`, this is my investment component. It uses retained monthly adjusted-close prices for BIL, IEF, LQD, ACWI, and AAPL. It calculates historical return and annualized volatility, then searches transparent five-percentage-point allocations.
+
+[2:24] Next, looking at my live app, the result of that appears under the Portfolio decision tab. This portfolio must be long-only, meet a 6.5% historical net-return target, hold at least 10% BIL, keep every sleeve at or below 70%, and stay within the filing-based AAPL cap. The default result is 70% BIL, 20% ACWI, and 10% AAPL, with a 6.80% historical net-return estimate and 4.98% volatility.
+
+[3:03] To show how I validated the connection between the two components, this is the `test_capstone.py` file. It contains the nine direct validation tests. The most important test checks a contradiction. Apple’s cash quality is Green, but liabilities to equity are 2.61x, which creates a Review state. The system permits the 10% cap but keeps the investment action at Committee Review. This prevents strong cash flow from becoming an unconditional approval.
+
+[3:33] Looking at the live app, the Stress and validation tab makes those test and sensitivity results visible in the app.
+
+[3:52] The next file I want to show is my validation-and-AI-use record. Scrolling down to the Locked Changed-Input Record, this section documents my AI-off Locked Changed-Input Record. I selected annual portfolio cost as a high-risk input because the portfolio only narrowly clears the 6.5% target at zero cost. With AI off, I wrote and pushed a prediction before running the test. I held fiscal year 2026, the Green 10% AAPL cap, and all 59 return observations fixed. I changed only annual cost from 0 to 375 basis points.
+
+[4:31] Going over to the app to demonstrate how I did that, over on the left side, I changed the annual portfolio cost to 375. You can see that the changed result appears in the app. The prediction matched. The net return moved from 6.80% to 6.84%. BIL fell from 70% to 20%, ACWI rose from 20% to 70%, and AAPL stayed at 10%. Volatility increased from 4.98% to 12.11%, and the portfolio remained feasible. So the action stayed Committee Review and the system verdict stayed Approve for Monitored Pilot.
+
+[5:17] The last thing I want to discuss in this video is in my `decision-memo.md` file, and that is the mandate rationale and limitations. It has a three-to-five-year cautious-growth horizon. The 6.5% historical net-return target comes from the Project 2 educational planning target: a 2.5% inflation assumption plus a four-percentage-point real-return objective. It is a design rule, not a forecast or recommendation for a specific client.
+
+[5:47] The 10% minimum BIL allocation is a liquidity reserve. The 70% maximum sleeve limit controls concentration, and the five-percentage-point allocation grid keeps the search transparent. Apple’s Green cash-quality state permits a 10% standalone Apple sleeve, but its 2.61x liabilities-to-equity ratio still requires Committee Review. Also, the cap only applies to the direct Apple sleeve. ACWI may already contain Apple, so the committee needs holdings look-through before implementation.
