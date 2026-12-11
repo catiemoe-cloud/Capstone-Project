@@ -1,0 +1,20 @@
+VIDEO 1 — BUILD, AI USE, AND EVIDENCE CHECK
+
+YouTube: https://youtu.be/3-mV_8-M24k
+Duration: 3:04
+
+Corrected transcript prepared from the YouTube caption file. Corrections are limited to clear captioning, capitalization, ticker, model-name, and financial-number errors.
+
+[0:00] Beginning Video 1, I want to specify that I built this Capstone with Codex, GPT-5.6-Terra medium, for coding, research organization, debugging, and documentation drafting. The analysis and committee decision are mine. This is for education, not investment advice.
+
+[0:19] First, looking at my README sections, this is Apple’s Cash-to-Conviction Gate. It asks whether Apple can be a capped satellite sleeve in a cautious-growth portfolio. I reused Apple’s filing-based cash-flow work from Project 1 and the constrained portfolio search from Project 2. The Capstone’s connection is that Apple’s 10-K cash-quality state controls the maximum AAPL allocation the portfolio can request.
+
+[0:47] Next, looking at my `corporate.py` file, the code calculates cash conversion and owner earnings from Apple’s 10-K, then assigns Green, Amber, Red, or Not known. That state sets the AAPL cap: 10% for Green, 5% for Amber, and 0% for Red or Not known.
+
+[1:07] Next, going over to my AI memo guard, AI does not calculate numbers or choose the portfolio. Its limited job is to explain a code-generated evidence packet in plain language. This live page generates a bounded prompt from code-printed evidence, including Apple’s 1.098x cash conversion, $136,056 million in owner earnings, 2.61x liabilities to equity, and the 10% AAPL maximum.
+
+[1:41] Now, looking at my validation and AI use, I checked the AI output instead of trusting it automatically. The accepted response used only printed evidence, and the numeric guard found no unsupported numbers. I then challenged it with a response claiming a 15% AAPL allocation and $150,000 million of operating cash flow. The guard flagged both claims, so I rejected that response. The completed prompt, accepted response, audit results, challenged output, and my decision to reject the unsupported response are all retained in this validation-and-AI-use record.
+
+[2:23] Looking back at my live app, going to the Apple 10-K evidence tab, Apple’s cash conversion is 1.098x. So, the cash-quality state is Green and the app permits a 10% AAPL sleeve, but liabilities to equity are 2.61x, above the 2.0x review threshold. Because of that, the investment action is Committee Review, while the system verdict is Approve for Monitored Pilot.
+
+[2:55] The system does not give a blanket buy recommendation. It supports a limited, monitored Apple allocation only if the committee separately reviews the leverage concern.
